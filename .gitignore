@@ -1,0 +1,27 @@
+# Сборка qmake
+build/
+debug/
+release/
+Makefile
+Makefile.*
+.qmake.stash
+*.o
+*.obj
+moc_*
+qrc_*
+ui_*
+object_script.*
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Qt Creator
+*.user
+*.user.*
+CMakeLists.txt.user*
+
+# Журналы и данные приложения (в репозиторий не попадают)
+*.log
+app.log*
+records.json
